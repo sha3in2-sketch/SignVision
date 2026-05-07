@@ -1,0 +1,27 @@
+# requirements.txt - Cleaned for Vercel deployment
+
+# Core dependencies (use specific, tested versions)
+#Old Line (Causing Conflict),New Line (Recommended Downgrade)
+tensorflow==2.10.0
+opencv-python==4.8.1.78
+mediapipe==0.10.11
+numpy
+pillow==10.0.0
+
+# General dependencies
+flask==2.3.3
+pyttsx3==2.90
+scipy>=1.10
+matplotlib>=3.6
+
+# OCR/Translation
+deep-translator>=1.8
+easyocr>=1.6
+pytesseract==0.3.13
+# Helper libraries
+pyenchant>=3.2
+
+# NOTE: Torch is a large dependency. If your model uses Keras/TensorFlow,
+# you might not need this. Remove if possible to speed up deployment.
+# If you need it, ensure you install the CPU version for Vercel's environment.
+torch

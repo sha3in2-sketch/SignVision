@@ -1,0 +1,1149 @@
+[
+  {
+    "pattern": [
+      "train"
+    ],
+    "sentence": "I need train."
+  },
+  {
+    "pattern": [
+      "want",
+      "college"
+    ],
+    "sentence": "I want college."
+  },
+  {
+    "pattern": [
+      "thanks"
+    ],
+    "sentence": "Thank you."
+  },
+  {
+    "pattern": [
+      "home"
+    ],
+    "sentence": "I need home."
+  },
+  {
+    "pattern": [
+      "call",
+      "woman"
+    ],
+    "sentence": "Please call my woman."
+  },
+  {
+    "pattern": [
+      "close",
+      "book"
+    ],
+    "sentence": "Please close the book."
+  },
+  {
+    "pattern": [
+      "close",
+      "door"
+    ],
+    "sentence": "Please close the door."
+  },
+  {
+    "pattern": [
+      "need",
+      "college"
+    ],
+    "sentence": "I need college, please."
+  },
+  {
+    "pattern": [
+      "thank"
+    ],
+    "sentence": "Thank you."
+  },
+  {
+    "pattern": [
+      "go",
+      "cab"
+    ],
+    "sentence": "I am going to the cab."
+  },
+  {
+    "pattern": [
+      "store"
+    ],
+    "sentence": "I need store."
+  },
+  {
+    "pattern": [
+      "market",
+      "low"
+    ],
+    "sentence": "My market is low."
+  },
+  {
+    "pattern": [
+      "go",
+      "school"
+    ],
+    "sentence": "I am going to the school."
+  },
+  {
+    "pattern": [
+      "go",
+      "bus"
+    ],
+    "sentence": "I am going to the bus."
+  },
+  {
+    "pattern": [
+      "close",
+      "home"
+    ],
+    "sentence": "Please close the home."
+  },
+  {
+    "pattern": [
+      "close",
+      "medicine"
+    ],
+    "sentence": "Please close the medicine."
+  },
+  {
+    "pattern": [
+      "very",
+      "hot"
+    ],
+    "sentence": "I am very hot."
+  },
+  {
+    "pattern": [
+      "phone",
+      "low"
+    ],
+    "sentence": "My phone is low."
+  },
+  {
+    "pattern": [
+      "open",
+      "market"
+    ],
+    "sentence": "Please open the market."
+  },
+  {
+    "pattern": [
+      "very",
+      "thirsty"
+    ],
+    "sentence": "I am very thirsty."
+  },
+  {
+    "pattern": [
+      "food"
+    ],
+    "sentence": "I need food."
+  },
+  {
+    "pattern": [
+      "go",
+      "phone"
+    ],
+    "sentence": "I am going to the phone."
+  },
+  {
+    "pattern": [
+      "sorry"
+    ],
+    "sentence": "Thank you."
+  },
+  {
+    "pattern": [
+      "close",
+      "help"
+    ],
+    "sentence": "Please close the help."
+  },
+  {
+    "pattern": [
+      "go",
+      "market"
+    ],
+    "sentence": "I am going to the market."
+  },
+  {
+    "pattern": [
+      "go",
+      "store"
+    ],
+    "sentence": "I am going to the store."
+  },
+  {
+    "pattern": [
+      "very",
+      "busy"
+    ],
+    "sentence": "I am very busy."
+  },
+  {
+    "pattern": [
+      "hello"
+    ],
+    "sentence": "Hello!"
+  },
+  {
+    "pattern": [
+      "go",
+      "notes"
+    ],
+    "sentence": "I am going to the notes."
+  },
+  {
+    "pattern": [
+      "call",
+      "family"
+    ],
+    "sentence": "Please call my family."
+  },
+  {
+    "pattern": [
+      "school"
+    ],
+    "sentence": "I need school."
+  },
+  {
+    "pattern": [
+      "market"
+    ],
+    "sentence": "I need market."
+  },
+  {
+    "pattern": [
+      "very",
+      "late"
+    ],
+    "sentence": "I am very late."
+  },
+  {
+    "pattern": [
+      "close",
+      "notes"
+    ],
+    "sentence": "Please close the notes."
+  },
+  {
+    "pattern": [
+      "want",
+      "home"
+    ],
+    "sentence": "I want home."
+  },
+  {
+    "pattern": [
+      "need",
+      "train"
+    ],
+    "sentence": "I need train, please."
+  },
+  {
+    "pattern": [
+      "bus",
+      "low"
+    ],
+    "sentence": "My bus is low."
+  },
+  {
+    "pattern": [
+      "close",
+      "charger"
+    ],
+    "sentence": "Please close the charger."
+  },
+  {
+    "pattern": [
+      "open",
+      "book"
+    ],
+    "sentence": "Please open the book."
+  },
+  {
+    "pattern": [
+      "close",
+      "phone"
+    ],
+    "sentence": "Please close the phone."
+  },
+  {
+    "pattern": [
+      "want",
+      "window"
+    ],
+    "sentence": "I want window."
+  },
+  {
+    "pattern": [
+      "door",
+      "low"
+    ],
+    "sentence": "My door is low."
+  },
+  {
+    "pattern": [
+      "open",
+      "window"
+    ],
+    "sentence": "Please open the window."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "hungry"
+    ],
+    "sentence": "I am hungry."
+  },
+  {
+    "pattern": [
+      "need",
+      "notes"
+    ],
+    "sentence": "I need notes, please."
+  },
+  {
+    "pattern": [
+      "call",
+      "child"
+    ],
+    "sentence": "Please call my child."
+  },
+  {
+    "pattern": [
+      "window"
+    ],
+    "sentence": "I need window."
+  },
+  {
+    "pattern": [
+      "call",
+      "teacher"
+    ],
+    "sentence": "Please call my teacher."
+  },
+  {
+    "pattern": [
+      "open",
+      "train"
+    ],
+    "sentence": "Please open the train."
+  },
+  {
+    "pattern": [
+      "open",
+      "notes"
+    ],
+    "sentence": "Please open the notes."
+  },
+  {
+    "pattern": [
+      "open",
+      "cab"
+    ],
+    "sentence": "Please open the cab."
+  },
+  {
+    "pattern": [
+      "need",
+      "home"
+    ],
+    "sentence": "I need home, please."
+  },
+  {
+    "pattern": [
+      "open",
+      "help"
+    ],
+    "sentence": "Please open the help."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "busy"
+    ],
+    "sentence": "I am busy."
+  },
+  {
+    "pattern": [
+      "call",
+      "boy"
+    ],
+    "sentence": "Please call my boy."
+  },
+  {
+    "pattern": [
+      "need",
+      "food"
+    ],
+    "sentence": "I need food, please."
+  },
+  {
+    "pattern": [
+      "charger"
+    ],
+    "sentence": "I need charger."
+  },
+  {
+    "pattern": [
+      "open",
+      "charger"
+    ],
+    "sentence": "Please open the charger."
+  },
+  {
+    "pattern": [
+      "window",
+      "low"
+    ],
+    "sentence": "My window is low."
+  },
+  {
+    "pattern": [
+      "go",
+      "charger"
+    ],
+    "sentence": "I am going to the charger."
+  },
+  {
+    "pattern": [
+      "need",
+      "medicine"
+    ],
+    "sentence": "I need medicine, please."
+  },
+  {
+    "pattern": [
+      "water"
+    ],
+    "sentence": "I need water."
+  },
+  {
+    "pattern": [
+      "want",
+      "market"
+    ],
+    "sentence": "I want market."
+  },
+  {
+    "pattern": [
+      "want",
+      "notes"
+    ],
+    "sentence": "I want notes."
+  },
+  {
+    "pattern": [
+      "help",
+      "low"
+    ],
+    "sentence": "My help is low."
+  },
+  {
+    "pattern": [
+      "help"
+    ],
+    "sentence": "I need help."
+  },
+  {
+    "pattern": [
+      "very",
+      "cold"
+    ],
+    "sentence": "I am very cold."
+  },
+  {
+    "pattern": [
+      "go",
+      "help"
+    ],
+    "sentence": "I am going to the help."
+  },
+  {
+    "pattern": [
+      "open",
+      "phone"
+    ],
+    "sentence": "Please open the phone."
+  },
+  {
+    "pattern": [
+      "want",
+      "water"
+    ],
+    "sentence": "I want water."
+  },
+  {
+    "pattern": [
+      "open",
+      "water"
+    ],
+    "sentence": "Please open the water."
+  },
+  {
+    "pattern": [
+      "close",
+      "school"
+    ],
+    "sentence": "Please close the school."
+  },
+  {
+    "pattern": [
+      "food",
+      "low"
+    ],
+    "sentence": "My food is low."
+  },
+  {
+    "pattern": [
+      "very",
+      "tired"
+    ],
+    "sentence": "I am very tired."
+  },
+  {
+    "pattern": [
+      "water",
+      "low"
+    ],
+    "sentence": "My water is low."
+  },
+  {
+    "pattern": [
+      "go",
+      "medicine"
+    ],
+    "sentence": "I am going to the medicine."
+  },
+  {
+    "pattern": [
+      "book",
+      "low"
+    ],
+    "sentence": "My book is low."
+  },
+  {
+    "pattern": [
+      "open",
+      "bus"
+    ],
+    "sentence": "Please open the bus."
+  },
+  {
+    "pattern": [
+      "want",
+      "bus"
+    ],
+    "sentence": "I want bus."
+  },
+  {
+    "pattern": [
+      "medicine"
+    ],
+    "sentence": "I need medicine."
+  },
+  {
+    "pattern": [
+      "close",
+      "train"
+    ],
+    "sentence": "Please close the train."
+  },
+  {
+    "pattern": [
+      "want",
+      "train"
+    ],
+    "sentence": "I want train."
+  },
+  {
+    "pattern": [
+      "close",
+      "bus"
+    ],
+    "sentence": "Please close the bus."
+  },
+  {
+    "pattern": [
+      "call",
+      "man"
+    ],
+    "sentence": "Please call my man."
+  },
+  {
+    "pattern": [
+      "open",
+      "store"
+    ],
+    "sentence": "Please open the store."
+  },
+  {
+    "pattern": [
+      "need",
+      "charger"
+    ],
+    "sentence": "I need charger, please."
+  },
+  {
+    "pattern": [
+      "open",
+      "school"
+    ],
+    "sentence": "Please open the school."
+  },
+  {
+    "pattern": [
+      "close",
+      "water"
+    ],
+    "sentence": "Please close the water."
+  },
+  {
+    "pattern": [
+      "need",
+      "cab"
+    ],
+    "sentence": "I need cab, please."
+  },
+  {
+    "pattern": [
+      "phone"
+    ],
+    "sentence": "I need phone."
+  },
+  {
+    "pattern": [
+      "open",
+      "door"
+    ],
+    "sentence": "Please open the door."
+  },
+  {
+    "pattern": [
+      "open",
+      "auto"
+    ],
+    "sentence": "Please open the auto."
+  },
+  {
+    "pattern": [
+      "want",
+      "school"
+    ],
+    "sentence": "I want school."
+  },
+  {
+    "pattern": [
+      "close",
+      "cab"
+    ],
+    "sentence": "Please close the cab."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "cold"
+    ],
+    "sentence": "I am cold."
+  },
+  {
+    "pattern": [
+      "train",
+      "low"
+    ],
+    "sentence": "My train is low."
+  },
+  {
+    "pattern": [
+      "want",
+      "food"
+    ],
+    "sentence": "I want food."
+  },
+  {
+    "pattern": [
+      "go",
+      "book"
+    ],
+    "sentence": "I am going to the book."
+  },
+  {
+    "pattern": [
+      "need",
+      "water"
+    ],
+    "sentence": "I need water, please."
+  },
+  {
+    "pattern": [
+      "how",
+      "are",
+      "you"
+    ],
+    "sentence": "How are you?"
+  },
+  {
+    "pattern": [
+      "close",
+      "food"
+    ],
+    "sentence": "Please close the food."
+  },
+  {
+    "pattern": [
+      "need",
+      "door"
+    ],
+    "sentence": "I need door, please."
+  },
+  {
+    "pattern": [
+      "auto",
+      "low"
+    ],
+    "sentence": "My auto is low."
+  },
+  {
+    "pattern": [
+      "help"
+    ],
+    "sentence": "Please help me."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "sick"
+    ],
+    "sentence": "I am sick."
+  },
+  {
+    "pattern": [
+      "close",
+      "market"
+    ],
+    "sentence": "Please close the market."
+  },
+  {
+    "pattern": [
+      "call",
+      "friend"
+    ],
+    "sentence": "Please call my friend."
+  },
+  {
+    "pattern": [
+      "need",
+      "phone"
+    ],
+    "sentence": "I need phone, please."
+  },
+  {
+    "pattern": [
+      "very",
+      "hungry"
+    ],
+    "sentence": "I am very hungry."
+  },
+  {
+    "pattern": [
+      "need",
+      "book"
+    ],
+    "sentence": "I need book, please."
+  },
+  {
+    "pattern": [
+      "need",
+      "store"
+    ],
+    "sentence": "I need store, please."
+  },
+  {
+    "pattern": [
+      "go",
+      "food"
+    ],
+    "sentence": "I am going to the food."
+  },
+  {
+    "pattern": [
+      "book"
+    ],
+    "sentence": "I need book."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "hot"
+    ],
+    "sentence": "I am hot."
+  },
+  {
+    "pattern": [
+      "need",
+      "auto"
+    ],
+    "sentence": "I need auto, please."
+  },
+  {
+    "pattern": [
+      "auto"
+    ],
+    "sentence": "I need auto."
+  },
+  {
+    "pattern": [
+      "college"
+    ],
+    "sentence": "I need college."
+  },
+  {
+    "pattern": [
+      "close",
+      "window"
+    ],
+    "sentence": "Please close the window."
+  },
+  {
+    "pattern": [
+      "college",
+      "low"
+    ],
+    "sentence": "My college is low."
+  },
+  {
+    "pattern": [
+      "charger",
+      "low"
+    ],
+    "sentence": "My charger is low."
+  },
+  {
+    "pattern": [
+      "medicine",
+      "low"
+    ],
+    "sentence": "My medicine is low."
+  },
+  {
+    "pattern": [
+      "open",
+      "medicine"
+    ],
+    "sentence": "Please open the medicine."
+  },
+  {
+    "pattern": [
+      "want",
+      "charger"
+    ],
+    "sentence": "I want charger."
+  },
+  {
+    "pattern": [
+      "close",
+      "college"
+    ],
+    "sentence": "Please close the college."
+  },
+  {
+    "pattern": [
+      "cab"
+    ],
+    "sentence": "I need cab."
+  },
+  {
+    "pattern": [
+      "call",
+      "girl"
+    ],
+    "sentence": "Please call my girl."
+  },
+  {
+    "pattern": [
+      "door"
+    ],
+    "sentence": "I need door."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "lost"
+    ],
+    "sentence": "I am lost."
+  },
+  {
+    "pattern": [
+      "very",
+      "lost"
+    ],
+    "sentence": "I am very lost."
+  },
+  {
+    "pattern": [
+      "want",
+      "book"
+    ],
+    "sentence": "I want book."
+  },
+  {
+    "pattern": [
+      "bus"
+    ],
+    "sentence": "I need bus."
+  },
+  {
+    "pattern": [
+      "want",
+      "medicine"
+    ],
+    "sentence": "I want medicine."
+  },
+  {
+    "pattern": [
+      "very",
+      "sick"
+    ],
+    "sentence": "I am very sick."
+  },
+  {
+    "pattern": [
+      "want",
+      "phone"
+    ],
+    "sentence": "I want phone."
+  },
+  {
+    "pattern": [
+      "open",
+      "college"
+    ],
+    "sentence": "Please open the college."
+  },
+  {
+    "pattern": [
+      "go",
+      "water"
+    ],
+    "sentence": "I am going to the water."
+  },
+  {
+    "pattern": [
+      "go",
+      "college"
+    ],
+    "sentence": "I am going to the college."
+  },
+  {
+    "pattern": [
+      "need",
+      "market"
+    ],
+    "sentence": "I need market, please."
+  },
+  {
+    "pattern": [
+      "notes",
+      "low"
+    ],
+    "sentence": "My notes is low."
+  },
+  {
+    "pattern": [
+      "go",
+      "home"
+    ],
+    "sentence": "I am going to the home."
+  },
+  {
+    "pattern": [
+      "close",
+      "auto"
+    ],
+    "sentence": "Please close the auto."
+  },
+  {
+    "pattern": [
+      "want",
+      "auto"
+    ],
+    "sentence": "I want auto."
+  },
+  {
+    "pattern": [
+      "notes"
+    ],
+    "sentence": "I need notes."
+  },
+  {
+    "pattern": [
+      "need",
+      "window"
+    ],
+    "sentence": "I need window, please."
+  },
+  {
+    "pattern": [
+      "open",
+      "home"
+    ],
+    "sentence": "Please open the home."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "late"
+    ],
+    "sentence": "I am late."
+  },
+  {
+    "pattern": [
+      "want",
+      "help"
+    ],
+    "sentence": "I want help."
+  },
+  {
+    "pattern": [
+      "go",
+      "auto"
+    ],
+    "sentence": "I am going to the auto."
+  },
+  {
+    "pattern": [
+      "home",
+      "low"
+    ],
+    "sentence": "My home is low."
+  },
+  {
+    "pattern": [
+      "go",
+      "train"
+    ],
+    "sentence": "I am going to the train."
+  },
+  {
+    "pattern": [
+      "need",
+      "bus"
+    ],
+    "sentence": "I need bus, please."
+  },
+  {
+    "pattern": [
+      "open",
+      "food"
+    ],
+    "sentence": "Please open the food."
+  },
+  {
+    "pattern": [
+      "need",
+      "help"
+    ],
+    "sentence": "I need help, please."
+  },
+  {
+    "pattern": [
+      "want",
+      "cab"
+    ],
+    "sentence": "I want cab."
+  },
+  {
+    "pattern": [
+      "store",
+      "low"
+    ],
+    "sentence": "My store is low."
+  },
+  {
+    "pattern": [
+      "want",
+      "door"
+    ],
+    "sentence": "I want door."
+  },
+  {
+    "pattern": [
+      "close",
+      "store"
+    ],
+    "sentence": "Please close the store."
+  },
+  {
+    "pattern": [
+      "want",
+      "store"
+    ],
+    "sentence": "I want store."
+  },
+  {
+    "pattern": [
+      "go",
+      "door"
+    ],
+    "sentence": "I am going to the door."
+  },
+  {
+    "pattern": [
+      "cab",
+      "low"
+    ],
+    "sentence": "My cab is low."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "thirsty"
+    ],
+    "sentence": "I am thirsty."
+  },
+  {
+    "pattern": [
+      "school",
+      "low"
+    ],
+    "sentence": "My school is low."
+  },
+  {
+    "pattern": [
+      "i",
+      "am",
+      "tired"
+    ],
+    "sentence": "I am tired."
+  },
+  {
+    "pattern": [
+      "need",
+      "school"
+    ],
+    "sentence": "I need school, please."
+  },
+  {
+    "pattern": [
+      "go",
+      "window"
+    ],
+    "sentence": "I am going to the window."
+  },
+  {
+    "pattern": [
+      "hi"
+    ],
+    "sentence": "Hello!"
+  }
+]
